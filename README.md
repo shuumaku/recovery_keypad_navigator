@@ -27,7 +27,11 @@ Use TWRP and OrangeFox with a physical D-pad, on phones without a touchscreen.
    include bootable/recovery/gui/keypadnav.mk
    ```
 
-`TW_KEYPAD_NAV_KEYMAP` remaps Linux key codes as `from:to`, and may be empty. Find your phone's codes with `getevent -l`. The navigator expects:
+> [!NOTE]
+> `TW_KEYPAD_NAV_KEYMAP` remaps Linux key codes as `from:to`, and may be empty.
+> Find your phone's codes with `getevent -l`.
+
+The script expects:
 
 | Key                   | Code               |
 | --------------------- | ------------------ |

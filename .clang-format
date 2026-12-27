@@ -1,0 +1,22 @@
+# TWRP's style: tabs, function and type braces on their own line
+BasedOnStyle: LLVM
+Standard: c++11
+UseTab: ForContinuationAndIndentation
+TabWidth: 4
+IndentWidth: 4
+ContinuationIndentWidth: 8
+ConstructorInitializerIndentWidth: 8
+AccessModifierOffset: -4
+ColumnLimit: 100
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction: true
+  AfterStruct: true
+  AfterClass: true
+  AfterNamespace: true
+PointerAlignment: Left
+DerivePointerAlignment: false
+SortIncludes: Never
+AllowShortFunctionsOnASingleLine: Inline
+AlignAfterOpenBracket: DontAlign
+BreakBeforeTernaryOperators: false

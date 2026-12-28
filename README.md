@@ -2,6 +2,8 @@
 
 Use TWRP and OrangeFox with a physical D-pad, on phones without a touchscreen.
 
+<img src="docs/phone-screen.png" alt="TWRP home screen with the yellow focus ring around the Advanced button" width="240">
+
 | Key                                 | Action                                                                  |
 | ----------------------------------- | ----------------------------------------------------------------------- |
 | Arrows                              | Move the focus ring, scroll lists, change sliders, move the text cursor |
@@ -15,7 +17,7 @@ Use TWRP and OrangeFox with a physical D-pad, on phones without a touchscreen.
 1. Install into the recovery source tree:
 
    ```
-   ./install.py ~/path/to/tree/bootable/recovery
+   python3 install.py ~/path/to/tree/bootable/recovery
    ```
 
    `--check` reports the state, `--remove` well, removes it.
